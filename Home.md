@@ -16,5 +16,3 @@ To write a new protocol, follow [this template](protocol-template)
 
 ## Yeast
 - [Colony PCR](yeast-colony-pcr)
-- [Yeast genetics must-read](2019-08-05-C-albicans-genetics-primer-MOMY19.pdf)
-
