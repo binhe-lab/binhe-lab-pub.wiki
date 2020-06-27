@@ -13,6 +13,7 @@ To write a new protocol, follow [this template](protocol-template)
 
 ## Informatics
 - [Connecting to lab servers](lab-server)
+- [Computational tips](compute-tips)
 
 ## Yeast
 - [Colony PCR](yeast-colony-pcr)
