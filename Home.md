@@ -12,7 +12,7 @@ To write a new protocol, follow [this template](protocol-template)
 - [Ordering Oligos](ordering-oligos)
 
 ## Informatics
-- [Connecting to lab servers](/docs/lab-server)
+- [Connecting to lab servers](lab-server)
 
 ## Yeast
 - [Colony PCR](yeast-colony-pcr)
