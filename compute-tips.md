@@ -4,7 +4,7 @@
 
 ## Remote computing
 The notes below may be specific to the Sun Grid Engine used by the ARGON cluster at the University of Iowa.
-- What if job state is "eqw"? [from](https://www.ace-net.ca/wiki/FAQ#Eqw:_Job_waiting_in_error_state)
+- What if job state is "eqw"? [reference](https://www.ace-net.ca/wiki/FAQ#Eqw:_Job_waiting_in_error_state)
     > If qstat or showq has "Eqw" in the STATE column for one of your jobs you can use
     > ```bash
     > $ qstat -j jobid | grep error
